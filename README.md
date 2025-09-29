@@ -1,4 +1,4 @@
-# Titanic: Eksik Pclass Değerlerinin İncelenmesi
+# Titanic: Farklı Pclass Katsayılarının İncelenmesi
 
 ## 📂 Veri Seti
 Bu projede kullanılan veri seti, **Kaggle Titanic: Machine Learning from Disaster** yarışmasına aittir.  
@@ -14,3 +14,4 @@ lojistik regresyon model performansına etkisi incelenmiştir.
 ## 📊 Sonuç
 - Lojistik regresyon, tek bir değişkende sayıların büyüklüğüne veya sıralamasına bağlı kalmaksızın, değişkenin logit üzerindeki etkisini öğrenir; bu nedenle tahminler genellikle değişmez.
 - Eğer değerler sınıf içinde rastgele ve çelişkili olsaydı, modelin skoru düşebilirdi.
+
